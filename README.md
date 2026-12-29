@@ -1,6 +1,6 @@
-# 製品のサポート終了日（EOL）と CVE の MCP サーバー（it-navi EOL Manager）
+# 製品のサポート終了日（EOL）と CVE の MCP サーバー（it-navi EOLチェッカー）
 
-AI アシスタントから、OS・言語・データベース・ミドルウェアなどのサポート終了日（EOL）と、製品に関係する CVE を検索できる、読み取り専用のリモート MCP サーバーです。利用には、EOL Manager の PRO か、組織の契約が必要です。
+AI アシスタントから、OS・言語・データベース・ミドルウェアなどのサポート終了日（EOL）と、製品に関係する CVE を検索できる、読み取り専用のリモート MCP サーバーです。利用には、EOLチェッカーの PRO か、組織の契約が必要です。
 
 [English](#english)
 
@@ -15,7 +15,7 @@ AI アシスタントから、OS・言語・データベース・ミドルウェ
 
 ## 始め方
 
-1. [EOL Manager に会員登録](https://eolmanager.it-navi.com/login/)（無料）をして、ログインします。PRO か組織の契約がない場合は、[プラン](https://eolmanager.it-navi.com/upgrade/)から申し込みます。
+1. [EOLチェッカーに会員登録](https://eolmanager.it-navi.com/login/)（無料）をして、ログインします。PRO か組織の契約がない場合は、[プラン](https://eolmanager.it-navi.com/upgrade/)から申し込みます。
 2. [アカウントのページ](https://eolmanager.it-navi.com/account/#mcp)の「MCP サーバ」で、API キーを発行します。キーは、発行した直後の1回だけ表示します。
 3. 利用する AI アシスタントに、接続先と API キーを設定します。
 
@@ -70,8 +70,8 @@ API キーを、リポジトリや Issue に書き込まないでください。
 
 ## 料金と回数
 
-- PRO か、契約が有効な組織に参加している会員が、1日3,000回まで利用できます。
-- 料金は [EOL Manager のプラン](https://eolmanager.it-navi.com/upgrade/)に記載しています。
+- PRO か、契約が有効な組織に参加している会員が、回数の制限なく利用できます。
+- 料金は [EOLチェッカーのプラン](https://eolmanager.it-navi.com/upgrade/)に記載しています。
 
 ## データの取得元
 
@@ -84,11 +84,11 @@ API キーを、リポジトリや Issue に書き込まないでください。
 
 - [it-navi-mcp](https://github.com/it-navi-jp/it-navi-mcp): SaaS・クラウドの障害情報（`https://mcp.it-navi.com/mcp`。無料）
 
-API キーと1日の回数は共通です。両方を利用するときは、2つとも設定します。
+API キーは共通です。両方を利用するときは、2つとも設定します。
 
 ## 関連するページ
 
-- [EOL Manager の MCP サーバの使い方](https://eolmanager.it-navi.com/mcp/)
+- [EOLチェッカーの MCP サーバの使い方](https://eolmanager.it-navi.com/mcp/)
 - [サポート終了日の一覧](https://eolmanager.it-navi.com/products/)（閲覧は無料）
 - [利用規約](https://eolmanager.it-navi.com/terms/)・[プライバシーポリシー](https://eolmanager.it-navi.com/privacy/)
 
@@ -96,12 +96,12 @@ API キーと1日の回数は共通です。両方を利用するときは、2�
 
 ## English
 
-A read-only remote MCP server for IT product end-of-life dates and related CVEs. Requires the EOL Manager PRO plan or an organization contract. This repository contains setup examples only, not the server source code.
+A read-only remote MCP server for IT product end-of-life dates and related CVEs. Requires the EOLチェッカー PRO plan or an organization contract. This repository contains setup examples only, not the server source code.
 
 - **Endpoint**: `https://mcp.it-navi.com/eol` (Streamable HTTP)
 - **Authentication**: send `Authorization: Bearer <API key>`. Create a free account, then issue a key on the [account page](https://eolmanager.it-navi.com/account/#mcp). OAuth is not supported.
 - **Tools**: product search, support dates per version, upcoming deadlines, change history, CVEs, and your watchlist
-- **Price**: PRO plan or organization contract, up to 3,000 calls per day
+- **Price**: PRO plan or organization contract, no daily call limit
 - **Dates**: YYYY-MM-DD (JST)
 - **Language**: tool descriptions and most text values are in Japanese.
 - **Support**: open an issue or email contact@it-navi.com
