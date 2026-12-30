@@ -8,7 +8,7 @@ AI アシスタントから、OS・言語・データベース・ミドルウェ
 
 ## できること
 
-- 「PostgreSQL 14 のサポートはいつ終わりますか」
+- 「PostgreSQL 14 のサポートはいつ終了しますか」
 - 「90日以内に期限を迎える OS を教えてください」
 - 「最近、サポート期限が変わった製品はありますか」
 - 「Ubuntu に関係する深刻な CVE を一覧にしてください」
@@ -24,6 +24,7 @@ AI アシスタントから、OS・言語・データベース・ミドルウェ
 | 接続先 | `https://mcp.it-navi.com/eol` |
 | 通信方式 | Streamable HTTP |
 | 認証 | `Authorization: Bearer <API キー>` |
+| 対応する MCP の仕様 | 2025-06-18・2025-03-26・2024-11-05 |
 
 リクエストのヘッダー（Authorization）を設定できる MCP クライアントで利用できます。OAuth だけに対応するクライアントでは利用できません。
 
@@ -70,7 +71,7 @@ API キーを、リポジトリや Issue に書き込まないでください。
 
 ## 料金と回数
 
-- PRO か、契約が有効な組織に参加している会員が、回数の制限なく利用できます。
+- PRO か、契約が有効な組織に参加している会員が、回数の制限なく利用できます。PRO の7日間お試しの期間中も利用できます。
 - 料金は [EOLチェッカーのプラン](https://eolmanager.it-navi.com/upgrade/)に記載しています。
 
 ## データの取得元
@@ -103,5 +104,6 @@ A read-only remote MCP server for IT product end-of-life dates and related CVEs.
 - **Tools**: product search, support dates per version, upcoming deadlines, change history, CVEs, and your watchlist
 - **Price**: PRO plan or organization contract, no daily call limit
 - **Dates**: YYYY-MM-DD (JST)
+- **MCP protocol versions**: 2025-06-18, 2025-03-26, 2024-11-05
 - **Language**: tool descriptions and most text values are in Japanese.
 - **Support**: open an issue or email contact@it-navi.com
